@@ -1,0 +1,61 @@
+h1 {
+    background-color: #E0F4F1;
+}
+
+h2 {
+    background-color: #FFEAD9;
+}
+
+h3 {
+    background-color: #E2F5EA;
+}
+
+h4 {
+    background-color: #FFF8DB;
+}
+
+form {
+    background-color: #EAF6FD;
+    border: 3px solid #8B5E3C;
+}
+
+form label, .btn {
+    color: #8B5E3C;
+}
+
+form input, .pickup, .notes {
+    border: 2px solid #B8E0F6;
+}
+
+.btn {
+    border: 2px solid #8B5E3C;
+    background-color: #FBE5EC;
+}
+.btn:hover {
+    background-color: #B8E0F6;
+}
+
+table, caption {
+    background-color: #FBE5EC;
+    padding: 8px;
+}
+
+figcaption {
+    color: #2A7B7B;
+}
+
+p {
+    color: #2A7B7B;
+}
+
+ul {
+    background-color: #F5EEFF;
+}
+
+
+@media (min-width: 700px) {
+    flex-direction: row;
+}
+img { max-width: 100%; height: auto; }
+
+:focus-visible
